@@ -21,5 +21,4 @@ Thumbs.db
 /kaggle/temp/*
 
 # Data (optional: ignore large CSVs)
-data/*.csv
-results/processed_accidents.csv
+data/processed_accidents.csv

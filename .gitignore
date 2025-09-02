@@ -22,3 +22,4 @@ Thumbs.db
 
 # Data (optional: ignore large CSVs)
 data/*.csv
+results/processed_accidents.csv
